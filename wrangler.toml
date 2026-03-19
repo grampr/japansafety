@@ -1,2 +1,6 @@
 name = "tenki-safety-analyzer"
+compatibility_date = "2026-03-20"
 pages_build_output_dir = "dist"
+
+[assets]
+directory = "./dist"
